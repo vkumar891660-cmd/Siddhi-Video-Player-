@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1736" />
+      <stop offset="100%" stop-color="#050a18" />
+    </linearGradient>
+    <linearGradient id="playMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60d5ff" />
+      <stop offset="45%" stop-color="#1d8dff" />
+      <stop offset="100%" stop-color="#0a46b8" />
+    </linearGradient>
+    <linearGradient id="playHighlight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#60d5ff" stop-opacity="0" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#1d8dff" flood-opacity="0.45" />
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <rect x="18" y="18" width="476" height="476" rx="96" fill="none" stroke="#2d7dff" stroke-opacity="0.22" stroke-width="4" />
+  <g filter="url(#glow)">
+    <path d="M174 134 C174 114 196 102 213 112 L386 226 C401 236 401 258 386 268 L213 382 C196 392 174 380 174 360 Z" fill="url(#playMain)" />
+    <path d="M196 150 L356 247 L196 247 Z" fill="url(#playHighlight)" opacity="0.42" />
+    <path d="M226 196 L310 247 L226 298 Z" fill="#060d20" fill-opacity="0.48" />
+  </g>
+</svg>

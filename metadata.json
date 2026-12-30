@@ -1,0 +1,6 @@
+{
+  "name": "Siddhi Video Player",
+  "description": "Modern 3D offline video player with glassmorphic themes, gesture controls, equalizer, subtitles, playlists, private vault, and automatic local video scanning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
